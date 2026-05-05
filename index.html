@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Study Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>📚 Study Planner</h1>
+
+    <div class="card">
+        <h2>📝 To-Do List</h2>
+        <input type="text" id="taskInput" placeholder="Enter your task...">
+        <button onclick="addTask()">Add</button>
+        <ul id="taskList"></ul>
+    </div>
+
+    <div class="card">
+        <h2>⏳ Exam Countdown</h2>
+        <input type="date" id="examDate">
+        <button onclick="showCountdown()">Check</button>
+        <p id="countdown"></p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
